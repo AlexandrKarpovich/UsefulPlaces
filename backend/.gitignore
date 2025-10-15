@@ -1,0 +1,31 @@
+# Environment variables
+.env
+
+# Binary files
+useful-places
+useful-places.exe
+
+# Data files
+data/
+
+# Logs
+*.log
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.txt
+go.work
+go.work.sum
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
